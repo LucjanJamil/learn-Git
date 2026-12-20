@@ -31,5 +31,6 @@ class Student {
 
 
 const student1 = new Student("Lucjan Jamil", "Senior Six", 19, "High school");
+const student2 = new Student("Louis Isaac", "Senior five", 20, "High school");
 
 console.log(student1.getRegistered())
